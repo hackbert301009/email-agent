@@ -1,0 +1,73 @@
+{
+  "company": {
+    "name": "SterilVision",
+    "tagline": "Innovative Lösungen für die Sterilgutaufbereitung",
+    "website": "https://www.sterilvision.de",
+    "industry": "Medizintechnik / Sterilgutaufbereitung / AEMP",
+    "country": "Deutschland",
+    "default_language": "de"
+  },
+  "value_propositions": [
+    "Effiziente und normkonforme Sterilgutaufbereitung",
+    "Reduzierung von Aufbereitungsfehlern und Beanstandungen",
+    "Unterstützung bei der Einhaltung von DIN EN ISO 13485, MDR und KRINKO/BfArM-Empfehlungen",
+    "Optimierung der Prozesse in der AEMP (Aufbereitungseinheit für Medizinprodukte)",
+    "Digitalisierung und Nachverfolgbarkeit im Sterilgutkreislauf",
+    "Schulung und Beratung für QM-Leitung und AEMP-Personal"
+  ],
+  "target_audiences": {
+    "qm_leiter": {
+      "label": "QM-Leiter / Qualitätsmanagement",
+      "pain_points": [
+        "Audits und Zertifizierungsdruck (ISO 13485, MDR)",
+        "Lückenhafte Dokumentation im Aufbereitungsprozess",
+        "Schulungsstand des Personals dokumentieren"
+      ],
+      "tone_recommendation": "technical"
+    },
+    "aemp": {
+      "label": "AEMP-Stationen / Sterilgutversorgung",
+      "pain_points": [
+        "Effizienz im täglichen Betrieb",
+        "Personalmangel und Schulungsbedarf",
+        "Lückenlose Chargendokumentation"
+      ],
+      "tone_recommendation": "technical"
+    },
+    "krankenhaus_einkauf": {
+      "label": "Krankenhauseinkauf / Beschaffung",
+      "pain_points": [
+        "Wirtschaftlichkeit der Aufbereitung",
+        "Verlässliche Lieferketten",
+        "Standardisierung über Klinikverbünde hinweg"
+      ],
+      "tone_recommendation": "professional"
+    },
+    "geschaeftsfuehrung": {
+      "label": "Klinikleitung / Geschäftsführung",
+      "pain_points": [
+        "Haftungsrisiken",
+        "Effizienz und Wirtschaftlichkeit",
+        "Reputation und Patientensicherheit"
+      ],
+      "tone_recommendation": "direct"
+    },
+    "banken": {
+      "label": "Banken / Investoren",
+      "pain_points": [
+        "Solide Geschäftsbasis im wachsenden Medizintechnikmarkt",
+        "Skalierbarkeit",
+        "Regulatorisches Umfeld"
+      ],
+      "tone_recommendation": "formal"
+    }
+  },
+  "default_call_to_action": "Hätten Sie Interesse an einem 15-minütigen, unverbindlichen Gespräch, in dem ich Ihnen unseren Ansatz für Ihre Einrichtung kurz vorstellen kann?",
+  "signature": {
+    "name": "Vor- Nachname",
+    "position": "Position bei SterilVision",
+    "phone": "+49 ...",
+    "email": "name@sterilvision.de",
+    "website": "www.sterilvision.de"
+  }
+}

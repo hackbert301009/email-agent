@@ -1,0 +1,33 @@
+# Umgebung & Secrets
+.env
+*.env.local
+
+# Empfängerdaten (Datenschutz)
+data/*.csv
+!data/*.example
+
+# Logs
+logs/*.log
+logs/*.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.venv/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Tests
+.pytest_cache/
+.coverage
+htmlcov/

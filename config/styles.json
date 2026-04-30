@@ -1,0 +1,44 @@
+{
+  "formal": {
+    "name": "Formal",
+    "description": "Hochsprachlich, distanziert, respektvoll. Für Erstkontakt mit Behörden, Banken, Großkunden.",
+    "instructions": "Schreibe in einem hochformalen, geschäftlichen Ton. Verwende ausschließlich die Höflichkeitsform (Sie). Keine Umgangssprache, keine Floskeln. Klare Struktur: Anrede, Anliegen, konkreter Mehrwert, Handlungsaufforderung, Grußformel. Vermeide Ausrufezeichen.",
+    "salutation_example": "Sehr geehrte Damen und Herren,",
+    "closing_example": "Mit freundlichen Grüßen"
+  },
+  "professional": {
+    "name": "Professionell",
+    "description": "Sachlich, kompetent, modern. Standard für B2B-Akquise.",
+    "instructions": "Schreibe sachlich und kompetent, aber zugänglich. Klare, prägnante Sätze. Konkreter Nutzen für den Empfänger steht im Mittelpunkt. Höflichkeitsform (Sie). Ein leichtes, modernes Geschäfts-Deutsch ohne übertriebene Formalität.",
+    "salutation_example": "Guten Tag Herr/Frau {Nachname},",
+    "closing_example": "Beste Grüße"
+  },
+  "friendly": {
+    "name": "Freundlich",
+    "description": "Warm, persönlich, einladend. Für Networking, Follow-ups, Zweitkontakt.",
+    "instructions": "Schreibe warm und persönlich, ohne unprofessionell zu wirken. Höflichkeitsform (Sie), aber zugänglicher Tonfall. Persönlicher Bezug, falls möglich. Kurze, lebendige Sätze. Echtes Interesse am Empfänger zeigen.",
+    "salutation_example": "Hallo Herr/Frau {Nachname},",
+    "closing_example": "Herzliche Grüße"
+  },
+  "direct": {
+    "name": "Direkt",
+    "description": "Knapp, klar, ohne Umschweife. Für Entscheider, die Klartext schätzen.",
+    "instructions": "Schreibe extrem knapp und auf den Punkt. Maximal 4-5 Sätze. Kein Smalltalk, sofort zum Anliegen. Konkreter Wert sofort sichtbar. Klare Handlungsaufforderung am Ende. Höflichkeitsform (Sie), aber prägnant.",
+    "salutation_example": "Herr/Frau {Nachname},",
+    "closing_example": "Beste Grüße"
+  },
+  "technical": {
+    "name": "Technisch",
+    "description": "Fachsprachlich, präzise. Für QM-Leiter, AEMP-Verantwortliche, technische Ansprechpartner.",
+    "instructions": "Verwende präzise Fachsprache aus dem Bereich Sterilgutaufbereitung, Qualitätsmanagement, Medizinprodukte. Beziehe dich auf relevante Normen (DIN EN ISO 13485, KRINKO/BfArM-Empfehlung, MDR). Sprich technische Probleme konkret an. Höflichkeitsform (Sie). Sachlich, kein Marketing-Sprech.",
+    "salutation_example": "Sehr geehrte/r Herr/Frau {Nachname},",
+    "closing_example": "Mit freundlichen Grüßen"
+  },
+  "consultative": {
+    "name": "Beratend",
+    "description": "Lösungsorientiert, fragend, Mehrwert-fokussiert. Wenn Beratung im Vordergrund steht.",
+    "instructions": "Stelle den Nutzen und die Beratungskompetenz in den Vordergrund. Greife eine typische Herausforderung der Zielgruppe auf und biete einen Lösungsansatz an. Formuliere mindestens eine offene Frage, die zum Gespräch einlädt. Höflichkeitsform (Sie). Augenhöhe, nicht belehrend.",
+    "salutation_example": "Sehr geehrte/r Herr/Frau {Nachname},",
+    "closing_example": "Mit besten Grüßen"
+  }
+}

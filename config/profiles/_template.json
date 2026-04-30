@@ -1,0 +1,34 @@
+{
+  "_comment": "Vorlage für ein neues Unternehmensprofil. Kopiere diese Datei und benenne sie nach deinem Unternehmen, z.B. 'mein_unternehmen.json'. Dann wird sie automatisch im Programm zur Auswahl angeboten.",
+  "company": {
+    "name": "MEIN UNTERNEHMEN",
+    "tagline": "Was macht euch aus? (1 Satz)",
+    "website": "https://www.example.com",
+    "industry": "Branche",
+    "country": "Deutschland",
+    "default_language": "de"
+  },
+  "value_propositions": [
+    "Was bietest du? (Punkt 1)",
+    "Was bietest du? (Punkt 2)",
+    "Was bietest du? (Punkt 3)"
+  ],
+  "target_audiences": {
+    "zielgruppe_1": {
+      "label": "Anzeigename der Zielgruppe",
+      "pain_points": [
+        "Welches Problem hat die Zielgruppe?",
+        "Welches noch?"
+      ],
+      "tone_recommendation": "professional"
+    }
+  },
+  "default_call_to_action": "Welche Handlungsaufforderung soll am Ende stehen?",
+  "signature": {
+    "name": "Vor- Nachname",
+    "position": "Position",
+    "phone": "+49 ...",
+    "email": "email@example.com",
+    "website": "www.example.com"
+  }
+}
